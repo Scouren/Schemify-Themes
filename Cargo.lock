@@ -4,12 +4,12 @@ version = 4
 
 [[package]]
 name = "schemify-abi"
-version = "1.0.1"
-source = "git+https://github.com/Scouren/Schemify-Plugins?rev=39da966d2ae77d7dbb0325d32c0b80d136f0262e#39da966d2ae77d7dbb0325d32c0b80d136f0262e"
+version = "2.0.1"
+source = "git+https://github.com/Scouren/Schemify-Plugins?rev=7859734c2fdcb9c40596d427969fc16f3750b7d4#7859734c2fdcb9c40596d427969fc16f3750b7d4"
 
 [[package]]
 name = "schemify-themes"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "schemify-abi",
 ]
