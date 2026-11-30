@@ -7,7 +7,7 @@ tagged; their entries are grouped by date.
 ## 0.2.0 - 2026-11-30
 
 - Changed: built on the SDK 2.0 (the Zig core behind its C ABI). The themes are the same.
-- Added: a logo, and a page in the store (`STORE.md`).
+- Added: a logo, and a README the store shows (the gallery moved to `GALLERY.md`).
 
 ## 0.1.0
 
