@@ -1,10 +1,15 @@
 # Changelog
 
 All notable changes to this project are documented here. The format follows
-[Keep a Changelog](https://keepachangelog.com/en/1.1.0/). No version has been tagged yet, so
-everything is under Unreleased, grouped by date.
+[Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versions before 0.2.0 were not
+tagged; their entries are grouped by date.
 
-## [Unreleased]
+## 0.2.0 - 2026-11-30
+
+- Changed: built on the SDK 2.0 (the Zig core behind its C ABI). The themes are the same.
+- Added: a logo, and a page in the store (`STORE.md`).
+
+## 0.1.0
 
 ### 2026-11-14
 

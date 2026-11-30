@@ -13,7 +13,7 @@ Each one recolours the editor's panels, dialogs and the schematic canvas. Pick o
 
 ## Install
 
-The plugin is not in the Schemify store yet. Add it to your `~/.config/schemify/init.lua`:
+Install **schemify-themes** from the store (Plugins, Browse), or add it to your `~/.config/schemify/init.lua`:
 
 ```lua
 schemify.pack.add {
